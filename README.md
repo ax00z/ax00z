@@ -1,6 +1,6 @@
 # Amir
 
-I set up business software, automate manual work and turn messy data into something people can use. I have a Computer Science degree, live in Dubai, and speak Arabic, English and Farsi.
+I set up business software, automate manual work and turn messy data into something people can use.
 
 [**Website**](https://ax00z.github.io) &nbsp;·&nbsp; [**Email**](mailto:a77ranjbar@gmail.com)
 
