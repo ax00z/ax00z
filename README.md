@@ -1,4 +1,4 @@
-# Amir Ranjbar
+# Amir
 
 I set up business software, automate manual work and turn messy data into something people can use. I have a Computer Science degree, live in Dubai, and speak Arabic, English and Farsi.
 
