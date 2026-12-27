@@ -1,24 +1,10 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Amir Ranjbar. Messy messages in, clean data out. Three order messages in Arabic, Arabizi and English, each turned into fabric, metres and price.">
-</picture>
-</p>
+# Amir Ranjbar
 
 I set up business software, automate manual work and turn messy data into something people can use. I have a Computer Science degree, live in Dubai, and speak Arabic, English and Farsi.
 
 [**Website**](https://ax00z.github.io) &nbsp;·&nbsp; [**Email**](mailto:a77ranjbar@gmail.com)
 
-## Order Desk
-
-Takes fabric orders by chat and puts them into Odoo. Customers write in Arabic, English or Arabizi, or send a voice note. It checks the stock, quotes a price with VAT and sends the invoice once they say yes. If a message isn't clear, it asks instead of guessing.
-
-[Watch the demo](https://ax00z.github.io/order-desk.mp4) &nbsp;·&nbsp; [How I built it](https://ax00z.github.io/blog/building-order-desk/)<br>
-<sub>Python, FastAPI, Odoo, SQLite, Docker</sub>
-
-<a href="https://ax00z.github.io/blog/building-order-desk/"><img src="assets/order-desk.png" width="100%" alt="Order Desk: a chat with a quote for black satin, next to swatches showing how many metres of each fabric are free"></a>
-
-## SandTrap and Locktrace
+## Projects
 
 <p>
 <a href="https://github.com/ax00z/SandTrap"><img src="assets/sandtrap.png" width="49%" alt="SandTrap: the same attack sent to two bots, one gives the refund and the other blocks it"></a>
@@ -34,6 +20,11 @@ Takes fabric orders by chat and puts them into Odoo. Customers write in Arabic, 
 
 [Open the dashboard](https://ax00z.github.io/Locktrace/) &nbsp;·&nbsp; [Code](https://github.com/ax00z/Locktrace)<br>
 <sub>Python, React, TypeScript, GitHub Actions</sub>
+
+**Order Desk** takes orders by chat and puts them into Odoo. Customers write in Arabic, English or Arabizi, or send a voice note. It checks the stock, quotes a price with VAT and sends the invoice once they say yes.
+
+[Watch the demo](https://ax00z.github.io/order-desk.mp4) &nbsp;·&nbsp; [How I built it](https://ax00z.github.io/blog/building-order-desk/)<br>
+<sub>Python, FastAPI, Odoo, SQLite, Docker</sub>
 
 ## More projects
 
