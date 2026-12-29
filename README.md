@@ -1,6 +1,6 @@
 # Amir
 
-I build tools for looking into things: chat exports, suspicious files, photos and insurance claims. I'm a Computer Science graduate in Dubai, looking for a first role in KYC, fraud, digital forensics or data quality. I speak Arabic, English and Farsi.
+I build tools for looking into things: chat exports, suspicious files, photos and insurance claims. I'm a Computer Science graduate in Dubai, looking for a first role in KYC, fraud, digital forensics or data quality.
 
 [**Website**](https://ax00z.github.io) &nbsp;·&nbsp; [**Email**](mailto:a77ranjbar@gmail.com)
 
