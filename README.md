@@ -1,6 +1,6 @@
 # Amir
 
-I look for patterns in messy data, like fraud flags, chat exports and public records, and explain what I find in plain language. I'm a Computer Science graduate in Dubai, looking for a first analyst role: data, business or fintech, including AML and fraud. I speak Arabic, English and Farsi.
+I look for patterns in messy data, like fraud flags, chat exports and public records, and explain what I find in plain language. 
 
 [**Website**](https://ax00z.github.io) &nbsp;·&nbsp; [**Email**](mailto:a77ranjbar@gmail.com)
 
